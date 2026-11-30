@@ -1,13 +1,12 @@
-<!-- section: intro; source: 0 -->
 # The War
 
 ## The Buns
-"For over 200 generations—that's almost 3 months—crazy, sneaky, evil dogs have been tricking and eating innocent little Buns while we just try to get away from the big, bad, demon dogs."
+"For over 200 generations—that's almost 3 months—crazy, sneaky, evil dogs have been tricking and eating innocent little Buns while we're just trying to play and eat our favorite carrots!"
 
 -*This message has been approved by the Council of Bun Rights*
 
 ## The Dogs
-"No, really, it's about stupid, meanie head Buns trying to starve poor puppy dogs out of existence."
+"No, really, it's about stupid, meanie head Buns trying to starve poor puppy dogs out of existence!"
 
 -*This ad has been paid fur by the Best Dog Auxiliary*
 

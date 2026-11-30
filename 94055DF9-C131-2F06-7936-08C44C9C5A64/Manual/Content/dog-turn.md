@@ -1,4 +1,3 @@
-<!-- section: dog-turn; source: 0 -->
 # Take a **Dog** Turn 🐕
 
 Draw cards, make plays and resolve any Chases, then discard down to the current hand limits. Take another Dog turn if any Buns are still in play. Once all Buns are out of play for the interval, score that interval.
@@ -68,23 +67,23 @@ When a Dog card affects a hidden Bun, that Bun’s owner must honestly report wh
 5. **Chased owner's Prep.** Only the chased Bun's owner may activate Prep, and only for that chased Bun. The owner may activate any number of applicable Prep. If the Chase is canceled, stop.
 6. **Declare Guards.** All players secretly choose Guard or Pass for each eligible Bun using its reusable choice card. Place the chosen end toward the Dog, face down beside that Bun. Once everyone has committed, choices are locked. Reveal together with a sideways flip, keeping the same end toward the Dog; do not flip end over end or rotate the card. Follow the sideways arrows on the back. Each Guard choice requires a separate Guard card from hand; Pass spends none. Choices cannot be taken back.
    Each Guard card commits one Roaming Bun you control to protect one chased Bun. Choose both Buns for each card. You may play at most one Guard card per Roaming Bun you control, using a different guarding Bun for each card. Burrowed, injured, and eaten Buns cannot guard. If you played a Nasty card against a Bun this Dog turn, you cannot play Guard to protect that Bun for the rest of the turn, including additional Chases. The window then closes. Being targeted does not prevent a player from using Guard or risking another of their Buns.
-7. **Resolve Guard.** If Guard was played, resolve the Cunning contest below. Success cancels the Chase. Failure adds the participating helpers to the Chase; it does not reopen Panic, Prep, or Guard.
+7. **Resolve Guard.** If Guard was played, resolve the Wits contest below. Success cancels the Chase. Failure adds the participating helpers to the Chase; it does not reopen Panic, Prep, or Guard.
 8. **Chase rolls.** The Dog makes its catch roll and each chased Bun makes its escape roll using d20s. Against a face-down Bun, the Dog takes **−6 to its catch roll**. Check Natural Rolls first; otherwise compare totals after the Bun's Chase modifier, the hidden-Bun penalty, and applicable card modifiers. The Dog's roll procedure against helpers exposed by a failed Guard remains to be decided.
 9. **Resolve ties.** Both sides reroll a tied Chase until it resolves.
    This does not permit another Panic or reopen earlier response steps.
 10. **Apply outcomes and scoring.** Apply capture or escape, the Dog's Eat or Injure choice when applicable, and the scoring rules below.
 
-### Guard and Cunning
+### Guard and Wits
 
 Guard is an immediate card held in hand, not a face-down Prep card.
-Buns work together: add the participating Buns' **Cunning** values to one shared d20 roll, rolled by the chased Bun's owner. The Dog rolls a d20 and adds its own Cunning.
+Buns work together: add the participating Buns' **Wits** values to one shared d20 roll, rolled by the chased Bun's owner. The Dog rolls a d20 and adds its own Wits.
 
 - **Buns win:** the Dog is driven off and the Chase is canceled. Guard does not kill the Dog.
 - **Dog wins:** the Dog Chases all participating Buns, including the helpers. Each must make a Chase roll and risks capture. For each Bun caught, the Dog chooses its outcome under Eat or Injure below.
 
 Natural 1s and 20s still apply to the Guard contest. Detailed Guard tie, reroll, and natural-roll scoring rules remain to be settled; do not assume that Guard opens additional Panic windows.
 
-The design intention is for a Dog's Cunning to be substantially higher than an individual Bun's, encouraging cooperation. For example, Buns with Cunning 4 and 3 roll d20 + 7 against a Dog with Cunning 12 rolling d20 + 12. These values are illustrative, not assigned card stats.
+The design intention is for a Dog's Wits to be substantially higher than an individual Bun's, encouraging cooperation. For example, Buns with Wits 4 and 3 roll d20 + 7 against a Dog with Wits 12 rolling d20 + 12. These values are illustrative, not assigned card stats.
 
 ### Chase roll outcomes
 

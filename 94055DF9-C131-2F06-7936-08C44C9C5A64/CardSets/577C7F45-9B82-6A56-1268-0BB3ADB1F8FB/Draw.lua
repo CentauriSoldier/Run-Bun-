@@ -104,9 +104,9 @@ return function(sObject, D, hDC)
     --draw the frame
     Forge.DrawImage(pFrame, 0, 0, nWidth, nHeight);
 
-    --stamp Cunning into the top-center metal plate on Bun and Dog cards
+    --stamp Wits into the top-center metal plate on Bun and Dog cards
     if (sType == "Bun" or sType == "Dog") then
-        Forge.DrawText("Cunning"..sType, nWidth / 2, nHeight * 0.02400000, tRow.Cunning or "", true, true);
+        Forge.DrawText("Wits"..sType, nWidth / 2, nHeight * 0.02400000, tRow.Wits or "", true, true);
     end
 
     --select the inherited Bun name color by sex
@@ -118,26 +118,52 @@ return function(sObject, D, hDC)
     local tNamePosition = tNamePositions[sType];
     Forge.DrawText(sNameStyle, tNamePosition.X, tNamePosition.Y, tRow.Name:gsub("-[qQ]", '?'), true, true);
 
-    --draw Bun and Dog tags on the left and their card type on the right
+    --keep the character type on its bar; center traits on the first line below it
     local tTypePosition = tTypePositions[sType];
+    local nCharacterTextTop;
     if (sType == "Bun" or sType == "Dog") then
         local sTypeText      = sType:upper();
         local nTypeWidth, nTypeHeight, nTypeMinX = STYLE["TYPE"].Prep(D, sTypeText);
         Forge.DrawText("TYPE", tTypePosition.X - nTypeWidth - nTypeMinX, tTypePosition.Y, sTypeText, false, true);
 
-        STYLE["INFORMATION"].Prep(D, tRow.Tags or "");
-        local nTagX         = nWidth * 0.10000000;
-        local sSeparator    = "";
-        for sTag in (tRow.Tags or ""):gmatch("[^,]+") do
-            sTag = sTag:match("^%s*(.-)%s*$");
-            local nTagY = tTypePosition.Y - D.GetTextHeight(sSeparator..sTag) / 2;
-            if (sSeparator ~= "") then
-                Forge.DrawText("INFORMATION", nTagX, nTagY, sSeparator, false, false);
-                nTagX = nTagX + D.GetTextWidth(sSeparator);
+        STYLE["INFORMATION"].Prep(D, tRow.Traits or "");
+        local tTags         = {};
+        for sTag in (tRow.Traits or ""):gmatch("[^,]+") do
+            local sText = sTag:match("^%s*(.-)%s*$");
+            local sName = sText:gsub("%s*%(%d+%)$", "");
+            tTags[#tTags + 1] = {Text = sText, Name = sName:gsub("^%-", ""), Negative = sName:sub(1, 1) == "-"};
+        end
+        table.sort(tTags, function(tLeft, tRight)
+            if (tLeft.Negative ~= tRight.Negative) then
+                return not tLeft.Negative;
             end
-            D.DrawText(nTagX, nTagY, sTag, CFG.Tag[sType][sTag].Color);
-            nTagX = nTagX + D.GetTextWidth(sTag);
-            sSeparator = ", ";
+            return tLeft.Name < tRight.Name;
+        end);
+        if (#tTags > 0) then
+            local nTagWidth      = 0;
+            local nTagHeight     = 0;
+            local nSeparatorWidth = D.GetTextWidth(", ");
+            for _, tTag in ipairs(tTags) do
+                tTag.Width = D.GetTextWidth(tTag.Text);
+                nTagWidth = nTagWidth + tTag.Width;
+                nTagHeight = math.max(nTagHeight, D.GetTextHeight(tTag.Text));
+            end
+            nTagWidth = nTagWidth + (#tTags - 1) * nSeparatorWidth;
+            local nTagScale = math.min(1, nWidth * 0.80000000 / math.max(1, nTagWidth));
+            local nTagX = (nWidth - nTagWidth * nTagScale) / 2;
+            local nTagY = nHeight * (sType == "Bun" and 0.68444444 or 0.67555556);
+            D.WithScale(nTagX, nTagY, nTagScale, function()
+                local nX = 0;
+                for nIndex, tTag in ipairs(tTags) do
+                    if (nIndex > 1) then
+                        Forge.DrawText("INFORMATION", nX, 0, ", ", false, false);
+                        nX = nX + nSeparatorWidth;
+                    end
+                    D.DrawText(nX, 0, tTag.Text, CFG.Tag[sType][tTag.Name].Color);
+                    nX = nX + tTag.Width;
+                end
+            end);
+            nCharacterTextTop = nTagY + nTagHeight * nTagScale + nHeight * 0.00888889;
         end
     else
         Forge.DrawText("TYPE", tTypePosition.X, tTypePosition.Y, sType:upper(), true, true);
@@ -146,7 +172,13 @@ return function(sObject, D, hDC)
     if type(_tRow.Description) == "table" then
 
         for k, v in ipairs(_tRow.Description) do
-            Forge.DrawText("TYPE", 415, 800 + k * 30, v, true, true);
+            local nDescriptionY = 800 + k * 30;
+            if (nCharacterTextTop) then
+                local _, nDescriptionHeight = STYLE["TYPE"].Prep(D, v);
+                nDescriptionY = math.max(nDescriptionY, nCharacterTextTop + nDescriptionHeight / 2);
+                nCharacterTextTop = nDescriptionY + nDescriptionHeight / 2 + nHeight * 0.00888889;
+            end
+            Forge.DrawText("TYPE", 415, nDescriptionY, v, true, true);
         end
     end
 
@@ -159,7 +191,8 @@ return function(sObject, D, hDC)
         for sBreak in sFlavor:gsub("\r\n", "\n"):gsub("\r", "\n"):gmatch("\n") do
             tModes[#tModes + 1] = "Wrap";
         end
-        Forge.DrawStyledTextFit("FLAVOR", nWidth * 0.10000000, nHeight * 0.85000000,
+        local nFlavorY = math.max(nHeight * 0.85000000, nCharacterTextTop or 0);
+        Forge.DrawStyledTextFit("FLAVOR", nWidth * 0.10000000, nFlavorY,
             sFlavor, nWidth * 0.80000000, tModes);
     end
 end

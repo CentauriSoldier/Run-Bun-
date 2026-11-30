@@ -1,4 +1,3 @@
-<!-- section: one-minute-teach; source: 0 -->
 # 🥕 The one-minute teach
 
 **3–8 players · 1 Dog · 2 Buns per Bun player · 1 day · 3 intervals**

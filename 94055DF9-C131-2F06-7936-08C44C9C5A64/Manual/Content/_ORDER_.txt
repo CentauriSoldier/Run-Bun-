@@ -1,11 +1,11 @@
 Cover
-intro
-setup
-card-types
-game
-effects
+Intro
+Setup
+The Day
+The Turn
+Cards
+Effects
 what-you-need
-start-playing
 dog-turn
 dusk
 dawn
@@ -13,3 +13,5 @@ one-minute-teach
 winning
 still-to-decide
 glossary
+Rules Guide
+Quicksheets

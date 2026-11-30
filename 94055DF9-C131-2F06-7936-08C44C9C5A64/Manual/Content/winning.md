@@ -1,4 +1,3 @@
-<!-- section: winning; source: 0 -->
 # 🏁 Who wins
 
 Add each player’s scores from all three intervals. **The highest score wins.**

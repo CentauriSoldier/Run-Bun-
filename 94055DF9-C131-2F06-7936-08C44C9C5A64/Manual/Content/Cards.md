@@ -1,25 +1,29 @@
-<!-- section: card-types; source: 0 -->
 # 🃏 Card Types
 
 ## 🃏 Card types
-| Side | Set | What it does |
+| Side | Deck | Set |
 | --- | --- | --- |
-| 🐇 **Bun** | **Bun** | Your Bun characters. |
-| 🐇 **Bun** | **Nice** | Helps another player’s Bun. |
-| 🐇 **Bun** | **Nasty** | Makes trouble for another player’s Bun. |
-| 🐇 **Bun** | **Panic** | Only the chased Bun's owner may play it for that Bun, in response to Startle. |
-| 🐇 **Bun** | **Prep** | Place one face down per Dog turn during the Bun preparation window. Flip optionally at its effect's timing, choose eligible targets, then discard after resolution. See the Chase sequence for flip limits. |
-| 🐇 **Bun** | **Scavenge** | One opportunity per Roaming Bun during Preparation. A successful Scavenge Check permits the card's supply-finding or card-exchange effect; other players' hands are off-limits. |
-| 🐇 **Bun** | **Guard** | One Guard card commits one Roaming Bun you control to protect one chased Bun. Play at most one Guard card per guarding Bun during the Guard step; failure exposes helpers to the Chase. |
-| 🐕 **Dog** | **Dog** | The Dog characters. |
-| 🐕 **Dog** | **Chase** | Starts a Chase and can specify how it’s affected. |
-| 🐕 **Dog** | **Lure** | Played with Prowl before Bun preparation; may affect Prep and Scavenge as specified by the card. |
-| 🐕 **Dog** | **Prowl** | Reveals Buns without catching them. |
-| 🐕 **Dog** | **Startle** | Up to one after declaring Chase and targets; opens the targeted owner's Panic response. |
+| **Bun** | **Bun** | **Bun** |
+| **Bun** | **Survival** | **Nice** |
+| **Bun** |  **Survival** |**Nasty** |
+| **Bun** |  **Survival** |**Panic** |
+| **Bun** |  **Survival** |**Prep** |
+| **Bun** |  **Survival** |**Scavenge** |
+| **Bun** |  **Survival** |**Guard** |
+| **Dog** |  **Dog** |**Dog** |
+| **Dog** | **Havoc** | **Chase** |
+| **Dog** | **Havoc** | **Lure** |
+| **Dog** | **Havoc** | **Prowl** |
+| **Dog** | **Havoc** | **Startle** |
+
+
+PATH_GAME() + "/Images/myIng.png"
+PATH_CARDSET("Alpha") + "/Images/Bun/Aisling.png"
+
 
 ### Bun
 
-Bun cards are the characters controlled by Bun players. Each player starts with two Buns, called a Brace. They begin face down; their owner may look at them. A Bun can escape, be injured, or be eaten. Escaped Buns provide Burrow plays. The same escaped or injured Bun returns at the start of the next interval; an eaten Bun is replaced. Cunning contributes to Guard, while the Chase modifier affects escape rolls.
+Bun cards are the characters controlled by Bun players. Each player starts with two Buns, called a Brace. They begin face down; their owner may look at them. A Bun can escape, be injured, or be eaten. Escaped Buns provide Burrow plays. The same escaped or injured Bun returns at the start of the next interval; an eaten Bun is replaced. Wits contributes to Guard, while the Chase modifier affects escape rolls.
 
 ### Nice
 
@@ -66,12 +70,12 @@ Choices cannot be changed after reveal. Keep the choice cards for reuse.
 
 **Nasty prevents Guard:** If you played a Nasty card against a Bun during this Dog turn, you cannot play a Guard card to protect that Bun for the rest of the turn. This restriction applies to that player and that Bun, including any additional Chases during the same turn.
 
-The chased Bun's owner rolls the shared defense d20 and adds the participating Buns' Cunning values, against the Dog's d20 plus Cunning. Success cancels the Chase without killing the Dog. Failure exposes all participating Buns, including helpers, to the Chase without reopening earlier response steps. Detailed ties, combining defended groups, and eligibility of already-chased helpers remain open; see Take a Dog Turn and Still to Decide.
+The chased Bun's owner rolls the shared defense d20 and adds the participating Buns' Wits values, against the Dog's d20 plus Wits. Success cancels the Chase without killing the Dog. Failure exposes all participating Buns, including helpers, to the Chase without reopening earlier response steps. Detailed ties, combining defended groups, and eligibility of already-chased helpers remain open; see Take a Dog Turn and Still to Decide.
 
 
 ### Dog
 
-The Dog character is controlled by the Dog player. Draw one Dog at setup and place it face up. Its traits can be referenced by card effects, and its Cunning is used in Guard contests. The Dog uses Havoc cards to pursue Buns. When it catches a Bun, it chooses whether to eat or injure it under the Chase rules.
+The Dog character is controlled by the Dog player. Draw one Dog at setup and place it face up. Its traits can be referenced by card effects, and its Wits is used in Guard contests. The Dog uses Havoc cards to pursue Buns. When it catches a Bun, it chooses whether to eat or injure it under the Chase rules.
 
 ### Chase
 
@@ -82,7 +86,7 @@ Treat each additional Chase as a brand-new Chase, following the same rules and f
 
 ### Lure
 
-Lure is a Havoc card played in the Dog's Prowl-and-Lure window before Bun preparation. It can bait Buns or affect subsequent Prep and Scavenge plays as its text specifies. Its play limit and individual effects remain to be defined.
+Lure is a Havoc card played in the Dog's Prowl-and-Lure window before Bun preparation. It can bait Buns or affect subsequent Prep and Scavenge plays as its text specifies.
 
 ### Prowl
 
@@ -96,19 +100,28 @@ The Dog may play one Startle after declaring the Chase and its targets. Startle 
 
 Traits are named attributes on Bun and Dog cards. Card effects can use them to identify eligible targets or specify bonuses, penalties, or other conditions. A trait does not grant an effect by itself; follow the text of the card that refers to it.
 
+A trait without a minus sign is positive: **Brave** means the character is brave. A minus sign before the trait name makes it negative: **-Brave** means the character is the opposite of brave. If neither is listed, the character has neither trait; absence is not a strength of zero. A character cannot have both the positive and negative version of the same trait.
+
+Each Bun has four different traits: two positive and two negative.
+
+Every listed trait on a Bun or Dog has a strength from 1 to 20, shown in parentheses after its name. **Brave (12)** and **-Brave (12)** have the same strength but opposite trait identities. The minus sign belongs to the trait name, never its strength. A card requiring **Brave** does not match **-Brave**, or a character with neither trait. Card effects can refer to both the trait and its strength; follow the card text to determine how that strength affects the result.
+
 ### Dog traits
 
 The current Dog traits are:
 
-- **Cruel** — Lets you finish your little speech. It likes the hopeful bit.
-- **Cunning** — The emergency exit was its idea. So was the arrow pointing toward it.
-- **Merciless** — Accepts apologies. Does not accept them as payment.
-- **Patient** — Your hiding place has an excellent view of you eventually needing a piss.
-- **Ravenous** — Calls it a food chain because calling it a queue upsets the Buns.
-- **Reckless** — The fence says KEEP OUT. It reads that as a serving suggestion.
-- **Relentless** — Still chasing the Bun whose missing poster has faded.
+1. **Brutal** — Crushes bones with one bite. The delicate part is remembering to chew.
+2. **Cruel** — Lets you finish your little speech. It likes the hopeful bit.
+3. **Cunning** — The emergency exit was its idea. So was the arrow pointing toward it.
+4. **Keen** — Can smell a Bun through three locked doors. Fear apparently travels well.
+5. **Merciless** — Accepts apologies. Does not accept them as payment.
+6. **Patient** — Your hiding place has an excellent view of you eventually needing a piss.
+7. **Ravenous** — Calls it a food chain because calling it a queue upsets the Buns.
+8. **Reckless** — The fence says KEEP OUT. It reads that as a serving suggestion.
+9. **Relentless** — Still chasing the Bun whose missing poster has faded.
+10. **Stealthy** — Makes no sound approaching. The screaming tends to give it away afterward.
 
-Each is a label that card effects may refer to, rather than a separate ability. The **Cunning** trait is distinct from the numeric Cunning stat.
+Each is a label that card effects may refer to, rather than a separate ability. The **Cunning** trait is distinct from the numeric Wits stat.
 
 A Dog can have more than one trait. For example, Gallows is **Ravenous** and **Relentless**. Just Wide Enough gives +3 to an escape roll against a **Reckless** Dog, so Gallows does not qualify based on its printed traits.
 
@@ -116,18 +129,28 @@ A Dog can have more than one trait. For example, Gallows is **Ravenous** and **R
 
 Bun traits serve the same purpose: card effects can refer to them to identify eligible Buns or specify conditions. The defined Bun traits are:
 
-- **Brave** — Stands up to monsters. The memorial portrait captures this beautifully.
-- **Clever** — Knows seventeen ways out. Explaining them has used up sixteen.
-- **Clumsy** — Trips over nothing. Nothing has an impressive body count.
-- **Curious** — Found out what the screaming was about. Now contributing.
-- **Empathic** — Understands the Dog is hungry. Wishes empathy came with a fucking off switch.
-- **Foodie** — Can identify every herb in the marinade. This is becoming uncomfortably relevant.
-- **Loyal** — Would never leave a friend behind. This makes the catering wonderfully predictable.
-- **Nimble** — Can turn on a sixpence. The Dog is hoping for change.
-- **Observant** — Spotted the trap, the teeth, and the suspicious absence of previous winners.
-- **Resourceful** — Built an escape ladder from scraps. Nobody asks whose belt that was.
-- **Selfish** — Believes every Bun deserves a chance. Preferably after theirs.
-- **Sneaky** — Leaves no footprints, no witnesses, and a friend holding the blame.
+### Bun traits
+
+1. **Adaptable** — Takes every change in stride. Being the main course will require a bigger stride.
+2. **Brave** — Stands up to monsters. The memorial portrait captures this beautifully.
+3. **Charming** — Can talk anyone into dinner. Still working on the distinction between guest and ingredient.
+4. **Clever** — Knows seventeen ways out. Explaining them has used up sixteen.
+5. **Content** — Wants for nothing. The Dog admires a Bun with no last requests.
+6. **Curious** — Found out what the screaming was about. Now contributing.
+7. **Determined** — Refuses to accept defeat. The Dog has agreed to call it lunch.
+8. **Dutiful** — Always sees a job through. Should have asked why the vegetables needed company.
+9. **Empathic** — Understands the Dog is hungry. Wishes empathy came with a fucking off switch.
+10. **Fast** — Leaves everyone else in the dust. Tries not to recognize the screaming.
+11. **Fastidious** — Removed a hair from the stew. Found its own fucking foot.
+12. **Foodie** — Can identify every herb in the marinade. This is becoming uncomfortably relevant.
+13. **Happy** — Finds a bright side to everything. Those teeth, for instance, are gleaming.
+14. **Loyal** — Would never leave a friend behind. This makes the catering wonderfully predictable.
+15. **Nimble** — Can turn on a sixpence. The Dog is hoping for change.
+16. **Observant** — Spotted the trap, the teeth, and the suspicious absence of previous winners.
+17. **Playful** — Thinks the chase is a game. Has some concerns about the scoring.
+18. **Resourceful** — Built an escape ladder from scraps. Nobody asks whose belt that was.
+19. **Selfless** — Always puts friends first. Insists on being eaten last so nobody has to watch.
+20. **Sneaky** — Leaves no footprints, no witnesses, and a friend holding the blame.
 
 These traits are defined but are not yet assigned to individual Buns.
 
@@ -143,8 +166,8 @@ These traits are defined but are not yet assigned to individual Buns.
 
 
 
-## Cunning value
+## Wits value
 
-Cunning is the agreed name for a comparative numeric card stat. In Guard, the participating Buns combine their values against the Dog's value.
-Individual values and other uses remain to be designed. The existing Dog trait also named Cunning is distinct from this new numeric stat; its naming needs review before implementation.
+Wits is the agreed name for a comparative numeric card stat. In Guard, the participating Buns combine their values against the Dog's value.
+Individual values and other uses remain to be designed. The existing Dog trait named Cunning is distinct from the numeric Wits stat.
 

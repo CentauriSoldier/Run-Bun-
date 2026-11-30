@@ -1521,7 +1521,7 @@ return serializer.restoreGraph({
                 },
                 [2] = {
                     ["value"] = {
-                        ["value"] = "anywhere",
+                        ["value"] = "normal",
                     },
                     ["key"] = {
                         ["value"] = "overflowWrap",
@@ -2045,7 +2045,7 @@ return serializer.restoreGraph({
                 },
                 [2] = {
                     ["value"] = {
-                        ["value"] = "anywhere",
+                        ["value"] = "normal",
                     },
                     ["key"] = {
                         ["value"] = "overflowWrap",

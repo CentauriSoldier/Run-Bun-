@@ -1,23 +1,22 @@
-<!-- section: dusk; source: 0 -->
 # 🌇 Score Each Interval
 
-Each interval ends when every Bun has **escaped, been eaten, or been injured**.
-Score each Brace separately, include any Natural Roll adjustments from its Chases, and record the result for that interval.
+Each Interval ends when every Bun has **escaped, been eaten, or been injured**.
+Score each Brace separately, include any Natural Roll adjustments from its Chases, and record the result for that Interval.
 
 | Outcome | **Bun** player | **Dog** |
 | --- | ---: | ---: |
 | **Bun** escaped | **+2**, plus any repeat-escape bonus | 0 |
 | **Bun** injured | **−(previous escapes + 1) × injury multiplier** | 0 |
 | **Bun** eaten | **−1** | **+1** |
-| Both **Buns** in the same **Brace** escaped that interval | **+1 extra** | 0 |
-| Both **Buns** in the same **Brace** were eaten that interval | **−1 extra** | **+1 extra** |
+| Both **Buns** in the same **Brace** escaped that Interval | **+1 extra** | 0 |
+| Both **Buns** in the same **Brace** were eaten that Interval | **−1 extra** | **+1 extra** |
 
 
 A full Brace eaten scores **−3** for its player and **+3** for the Dog. The Dog earns the same catch points whether a Bun is fresh or has escaped before.
 
 ## 🐾 Repeat escapes
 
-Each time a Bun escapes, add **+1 for each earlier interval that same Bun escaped**.
+Each time a Bun escapes, add **+1 for each earlier Interval that same Bun escaped**.
 
 | Escape by the same **Bun** | Points |
 | --- | ---: |
@@ -25,12 +24,12 @@ Each time a Bun escapes, add **+1 for each earlier interval that same Bun escape
 | Second | **3** |
 | Third | **4** |
 
-The per-interval **+1 Brace bonus** still applies. If the same two Buns escape on all three intervals, they score **5 + 7 + 9 = 21 points**. A Bun that escaped during Dawn and was injured during Noon gets **3 points** if it escapes during Dusk.
+The per-Interval **+1 Brace bonus** still applies. If the same two Buns escape on all three Intervals, they score **5 + 7 + 9 = 21 points**. A Bun that escaped during Dawn and was injured during Noon gets **3 points** if it escapes during Dusk.
 It has only one earlier escape.
 
 ## 🧮 Per-Interval **Brace** score matrix
 
-Read each row in either order. The scores include the per-interval Brace bonus or penalty. Add any Natural Roll adjustments separately. For each injured Bun, use its actual penalty from **Eat or Injure**.
+Read each row in either order. The scores include the per-Interval Brace bonus or penalty. Add any Natural Roll adjustments separately. For each injured Bun, use its actual penalty from **Eat or Injure**.
 
 | One **Bun** | Other **Bun** | **Bun** player | **Dog** |
 | --- | --- | ---: | ---: |

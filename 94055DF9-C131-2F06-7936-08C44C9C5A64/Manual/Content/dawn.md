@@ -1,4 +1,3 @@
-<!-- section: dawn; source: 0 -->
 # 🌅 Reset Between Intervals
 
 After scoring Dawn or Noon, reset the Buns for the next interval and advance the Interval card. After Dusk, total the scores instead; the game is over.

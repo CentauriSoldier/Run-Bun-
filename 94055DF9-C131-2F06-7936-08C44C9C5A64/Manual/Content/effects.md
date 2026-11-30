@@ -1,4 +1,3 @@
-<!-- section: effects; source: 0 -->
 # Effects
 
 Effects is the shared term for named abilities and statuses. See the glossary for their definitions, timing and rules.
