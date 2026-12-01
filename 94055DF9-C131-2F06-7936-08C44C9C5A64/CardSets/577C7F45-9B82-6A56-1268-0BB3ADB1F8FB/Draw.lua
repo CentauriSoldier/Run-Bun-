@@ -6,9 +6,41 @@ return function(sObject, D, hDC)
     local tRow          = _tRow;
     local nWidth        = _nCardWidth;
     local nHeight       = _nCardHeight;
+    local sType         = tRow.Type;
+
+    --Draw the tracker frame over black, then its configured trait names.
+    if (sType == "Trait") then
+        Forge.DrawRectangle(0, 0, nWidth, nHeight, 0x000000FF);
+        Forge.DrawImage(_pCardSet.."/Images/Components/Frame Trait.png", 0, 0, nWidth, nHeight);
+
+        local tTraits = {};
+        for sTrait in pairs(CFG.Trait.Bun) do
+            tTraits[#tTraits + 1] = sTrait;
+        end
+        table.sort(tTraits);
+
+        STYLE["INFORMATION"].Prep(D, "");
+        local nTextWidth    = 0;
+        for _, sTrait in ipairs(tTraits) do
+            nTextWidth = math.max(nTextWidth, D.GetTextWidth(sTrait));
+        end
+        local nTextScale    = math.min(1, nWidth * 0.23000000 / math.max(1, nTextWidth));
+        local nRows         = math.ceil(#tTraits / 2);
+        local nRowSpacing   = nHeight * 0.51000000 / math.max(1, nRows - 1);
+        for nIndex, sTrait in ipairs(tTraits) do
+            local bRight    = nIndex > nRows;
+            local nRow      = (nIndex - 1) % nRows;
+            local nX        = bRight and nWidth * 0.74000000 - D.GetTextWidth(sTrait) * nTextScale or nWidth * 0.24000000;
+            local nY        = nHeight * 0.24000000 + nRow * nRowSpacing;
+            D.WithScale(nX, nY, nTextScale, function()
+                D.DrawText(0, 0, sTrait, Color.RGB(42, 29, 24));
+            end);
+        end
+        return;
+    end
 
     --Choice scenes already include their opposite-facing Yes and No labels
-    if (tRow.Type == "Choice") then
+    if (sType == "Choice") then
         local pImages = _pCardSet.."/Images";
         Forge.DrawImage(pImages.."/Choice/"..tRow.Name..".png", 0, 0, nWidth, nHeight);
         Forge.DrawImage(pImages.."/Components/Frame Choice.png", 0, 0, nWidth, nHeight);
@@ -16,7 +48,7 @@ return function(sObject, D, hDC)
     end
 
     --the Clockwork interval tracker is already a complete illustrated card
-    if (tRow.Type == "Interval") then
+    if (sType == "Interval") then
         local nScale       = math.min(nWidth / 1049, nHeight / 1500);
         local nArtWidth    = 1049 * nScale;
         local nArtHeight   = 1500 * nScale;
@@ -27,7 +59,7 @@ return function(sObject, D, hDC)
     end
 
     --day illustrations sit beneath the shared frame; rules are not authored yet
-    if (tRow.Type == "Almanac") then
+    if (sType == "Almanac") then
         local pImages      = _pCardSet.."/Images";
         local sCreature    = tRow.Name:gsub("^Day of the ", "");
         Forge.DrawImageCropped(pImages.."/Almanac/"..tRow.Name..".png",
@@ -88,7 +120,6 @@ return function(sObject, D, hDC)
         Scavenge = {X = nWidth / 2, Y = nHeight * 0.63400000},
     };
 
-    local sType         = tRow.Type;
     local sNameStyle    = sType.."Name";
     local pImages       = _pCardSet.."/Images";
     local pComponents   = pImages.."/Components";
@@ -159,7 +190,7 @@ return function(sObject, D, hDC)
                         Forge.DrawText("INFORMATION", nX, 0, ", ", false, false);
                         nX = nX + nSeparatorWidth;
                     end
-                    D.DrawText(nX, 0, tTag.Text, CFG.Tag[sType][tTag.Name].Color);
+                    D.DrawText(nX, 0, tTag.Text, CFG.Trait[sType][tTag.Name].Color);
                     nX = nX + tTag.Width;
                 end
             end);

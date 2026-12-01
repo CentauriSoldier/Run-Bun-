@@ -1,11 +1,10 @@
 return {
-    Tag = {
+    Trait = {
         Bun = {
             Adaptable = {Color = Color.RGB(45,     140,    145)},
             Brave    = {Color = Color.RGB(180,    40,     45)},
             Charming = {Color = Color.RGB(190,    80,     145)},
             Clever   = {Color = Color.RGB(40,     100,    200)},
-            Clumsy   = {Color = Color.RGB(170,    100,    45)},
             Content  = {Color = Color.RGB(90,     145,    75)},
             Curious  = {Color = Color.RGB(0,      145,    155)},
             Determined = {Color = Color.RGB(175,    75,     50)},
@@ -21,7 +20,6 @@ return {
             Playful  = {Color = Color.RGB(200,    120,    40)},
             Resourceful = {Color = Color.RGB(155,    105,    50)},
             Selfless = {Color = Color.RGB(180,    85,     130)},
-            Selfish  = {Color = Color.RGB(115,    35,     90)},
             Sneaky   = {Color = Color.RGB(65,     105,    50)},
         },
         Dog = {
