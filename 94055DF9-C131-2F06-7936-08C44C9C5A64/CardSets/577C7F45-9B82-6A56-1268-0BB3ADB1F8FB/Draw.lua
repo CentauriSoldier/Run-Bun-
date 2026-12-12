@@ -2,7 +2,7 @@
 @fqxn Run Bun!.Alpha.Draw
 @desc Draws this card face. Add drawing calls inside the returned function.
 ]]
-return function(sObject, D, hDC)
+local function drawCard(sObject, D, hDC)
     local tRow          = _tRow;
     local nWidth        = _nCardWidth;
     local nHeight       = _nCardHeight;
@@ -200,7 +200,38 @@ return function(sObject, D, hDC)
         Forge.DrawText("TYPE", tTypePosition.X, tTypePosition.Y, sType:upper(), true, true);
     end
 
-    if type(_tRow.Description) == "table" then
+    if (sType == "Lure" and type(tRow.Description) == "table" and tRow.Description.Carrot) then
+        local tLure = tRow.Description;
+        local nLeft = nWidth * 0.22;
+        local nTop = nHeight * 0.68;
+        for nIndex, sLine in ipairs(tLure) do
+            Forge.DrawStyledTextFit("INFORMATION", nLeft, nTop + (nIndex - 1) * nHeight * 0.04,
+                sLine, nWidth * 0.50, {"Shrink"});
+        end
+
+        local nPaidY = nHeight * 0.81;
+        local _, _, _, nPaidHeight = Forge.DrawStyledTextFit("INFORMATION", nLeft, nPaidY,
+            tLure.PaidCompel, nWidth * 0.68, {"Shrink"});
+
+        --The standalone prize is larger; payment stays aligned with its rule line.
+        local tBadges = {
+            {Symbol = tLure.Carrot, Count = tLure.CarrotCount, X = nWidth * 0.81, Y = nHeight * 0.715, Size = nWidth * 0.075},
+            {Symbol = tLure.Cost, Count = tLure.CostCount, X = nWidth * 0.14, Y = nPaidY + nPaidHeight / 2, Size = nWidth * 0.045},
+        };
+        for _, tBadge in ipairs(tBadges) do
+            local nSymbolSize = tBadge.Size;
+            Forge.DrawImage("Symbols/"..tBadge.Symbol..".png",
+                tBadge.X - nSymbolSize, tBadge.Y - nSymbolSize / 2, nSymbolSize, nSymbolSize);
+            local sCount = tostring(tBadge.Count);
+            local _, nCountHeight = STYLE["TOKENVALUE"].Prep(D, sCount);
+            D.WithScale(tBadge.X + nSymbolSize * 0.51, tBadge.Y, nSymbolSize / math.max(1, nCountHeight), function()
+                Forge.DrawText("TOKENVALUE", 0, 0, sCount, true, true);
+            end);
+        end
+        Forge.DrawStyledTextFit("INFORMATION", nLeft, nHeight * 0.87,
+            "Reward: "..tLure.Reward, nWidth * 0.68, {"Shrink"});
+        nCharacterTextTop = nHeight * 0.92;
+    elseif type(_tRow.Description) == "table" then
 
         for k, v in ipairs(_tRow.Description) do
             local nDescriptionY = 800 + k * 30;
@@ -222,8 +253,17 @@ return function(sObject, D, hDC)
         for sBreak in sFlavor:gsub("\r\n", "\n"):gsub("\r", "\n"):gmatch("\n") do
             tModes[#tModes + 1] = "Wrap";
         end
-        local nFlavorY = math.max(nHeight * 0.85000000, nCharacterTextTop or 0);
+        local nFlavorY = math.max(nHeight * 0.74000000, nCharacterTextTop or 0);
         Forge.DrawStyledTextFit("FLAVOR", nWidth * 0.10000000, nFlavorY,
             sFlavor, nWidth * 0.80000000, tModes);
     end
+end
+
+--Inset the composed front while keeping an opaque backing across the bleed.
+return function(sObject, D, hDC)
+    Forge.DrawRectangle(0, 0, _nCardWidth, _nCardHeight, 0x291C16FF);
+    local nScale = 0.84;
+    D.WithScale(_nCardWidth * (1 - nScale) / 2, _nCardHeight * (1 - nScale) / 2, nScale, function()
+        drawCard(sObject, D, hDC);
+    end);
 end

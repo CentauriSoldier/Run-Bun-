@@ -213,6 +213,54 @@
 }
 .font-lurename[data-inline] { font-size: inherit; }
 
+/* style: MANUALBODY */
+.font-manualbody {
+	font-family: "Segoe UI", sans-serif;
+	font-size: 12pt;
+	font-weight: 400;
+	font-style: normal;
+	font-synthesis: weight style;
+	color: rgba(48,36,25,1);
+	letter-spacing: 0em;
+	text-decoration-line: none;
+	text-shadow: none;
+	-webkit-text-stroke: 0 transparent;
+	paint-order: stroke fill;
+}
+.font-manualbody[data-inline] { font-size: inherit; }
+
+/* style: MANUALGLOSSARYLIGHT */
+.font-manualglossarylight {
+	font-family: "Segoe UI", sans-serif;
+	font-size: 12pt;
+	font-weight: 400;
+	font-style: normal;
+	font-synthesis: weight style;
+	color: rgba(255,221,128,1);
+	letter-spacing: 0em;
+	text-decoration-line: none;
+	text-shadow: none;
+	-webkit-text-stroke: 0 transparent;
+	paint-order: stroke fill;
+}
+.font-manualglossarylight[data-inline] { font-size: inherit; }
+
+/* style: MANUALWHITE */
+.font-manualwhite {
+	font-family: "Segoe UI", sans-serif;
+	font-size: 12pt;
+	font-weight: 400;
+	font-style: normal;
+	font-synthesis: weight style;
+	color: rgba(255,255,255,1);
+	letter-spacing: 0em;
+	text-decoration-line: none;
+	text-shadow: none;
+	-webkit-text-stroke: 0 transparent;
+	paint-order: stroke fill;
+}
+.font-manualwhite[data-inline] { font-size: inherit; }
+
 /* style: NASTYNAME */
 .font-nastyname {
 	font-family: "Metal Mania", sans-serif;
@@ -368,6 +416,22 @@
 	-webkit-text-fill-color: transparent;
 }
 .font-startlename[data-inline] { font-size: inherit; }
+
+/* style: TOKENVALUE */
+.font-tokenvalue {
+	font-family: "Stardos Stencil", sans-serif;
+	font-size: 12pt;
+	font-weight: 700;
+	font-style: normal;
+	font-synthesis: weight style;
+	color: rgba(255,239,196,1);
+	letter-spacing: 0em;
+	text-decoration-line: none;
+	text-shadow: none;
+	-webkit-text-stroke: 0.0625em rgba(24,14,10,1);
+	paint-order: stroke fill;
+}
+.font-tokenvalue[data-inline] { font-size: inherit; }
 
 /* style: TYPE */
 .font-type {

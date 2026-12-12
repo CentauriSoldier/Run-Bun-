@@ -14,11 +14,23 @@ Follow these sections in order as the game advances through its day. Place a tok
 
 During each Interval, repeat the full turn sequence. After each turn, if any Buns are still Roaming, begin another turn. Keep taking turns until every Bun has escaped, been injured, or been eaten. This ends the Interval.
 
-1. **Dawn.** Begin the first Interval and repeat the turn sequence until it ends.
-2. **Noon.** Move to the second Interval and repeat the turn sequence until it ends.
-3. **Dusk.** Repeat the turn sequence through the final Interval. Completing Dusk ends the game.
-
 Each Interval changes play through its own modifiers, giving Dawn, Noon, and Dusk a different flavor each game.
+
+<Container width="700" height="998" align="center">
+![Interval card front: Dawn, Noon, and Dusk](PATH_CARDSET("Alpha") + "/Images/Clockwork/Interval.png")
+
+<Container width="76%" x="12%" y="14%" background="#000000B3" style="ManualWhite" glossary="ManualGlossaryLight" padding="14" shape="rounded" radius="20">
+**Dawn.** Begin the first Interval and repeat the turn sequence until it ends.
+</Container>
+
+<Container width="76%" x="12%" y="43%" background="#000000B3" style="ManualWhite" glossary="ManualGlossaryLight" padding="14" shape="rounded" radius="20">
+**Noon.** Move to the second Interval and repeat the turn sequence until it ends.
+</Container>
+
+<Container width="76%" x="12%" y="73%" background="#000000B3" style="ManualWhite" glossary="ManualGlossaryLight" padding="14" shape="rounded" radius="20">
+**Dusk.** Repeat the turn sequence through the final Interval. Completing Dusk ends the game.
+</Container>
+</Container>
 
 ## Sieze the Day
 

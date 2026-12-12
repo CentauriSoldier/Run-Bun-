@@ -4,6 +4,12 @@ Automatic Links: true
 Hover Delay: 600
 [[/Glossary Settings]]
 
+
+
+
+
+
+
 # Glossary
 
 (( Almanac ))
@@ -65,10 +71,6 @@ Any adversarial Bun-versus-Bun roll.
 A Cozy Bun cannot be targeted by a Chase unless the Dog has used Prowl on **that Bun**. If Cozy is applied in response to a Chase that it prevents, cancel that Chase. Playing Prowl on a different Bun does not bypass Cozy.
 
 Cozy's duration and whether an earlier turn's Prowl counts remain undecided.
-
-(( Wits ))
-
-A numeric stat used in Guard contests. Participating Buns combine their Wits values against the Dog's Wits value. The Dog trait named Cunning is distinct from this stat.
 
 (( Dawn ))
 [[ Dawns ]]
@@ -142,7 +144,7 @@ Turn an Exposed Bun card face down. This applies to any Bun card, including Prep
 
 (( Injured ))
 
-An Injured Bun is one the Dog has released after catching it. It is placed Hidden (face down) in the Burrow area and cannot play Burrow cards.
+An Injured Bun is one the Dog has released after catching it. It is placed face down in the Burrow area and cannot play Burrow effects.
 
 (( Interval ))
 [[ Intervals ]]
@@ -200,7 +202,7 @@ A Bun card kept Hidden in its owner's area until activated. It is not assigned t
 (( Prowl ))
 [[ Prowls ]]
 
-A Dog card that reveals Buns. It cannot catch them; catching requires a Chase.
+A Dog card that reveals Buns (but doesn't normally catch them).
 
 (( Reaction ))
 [[ Reactions ]]
@@ -209,7 +211,7 @@ A card played in response to an event. For example, Panic responds to Startle du
 
 (( Release ))
 
-Applies only if the Dog catches a Bun. The Bun's player loses points, and the Dog gains no points. Place the released Bun in the Burrow area, Hidden and Injured.
+Applies only if the Dog catches a Bun. The Bun's player loses points, and the Dog gains no points. Place the released Bun in the Burrow area, Injured, and face down.
 
 The point loss is intended to be high; the exact amount remains undecided.
 
@@ -243,3 +245,7 @@ Named attributes on Bun and Dog cards that card effects can refer to. Trait name
 Roll twice and take the worse of the two results.
 
 If Unlucky specifies a type of roll, it applies only to that type. For example, **Unlucky on escape rolls** applies only to escape rolls. If no type is specified, Unlucky applies to all rolls.
+
+(( Wits ))
+
+A numeric stat used in Guard contests. Participating Buns combine their Wits values against the Dog's Wits value. The Dog trait named Cunning is distinct from this stat.
