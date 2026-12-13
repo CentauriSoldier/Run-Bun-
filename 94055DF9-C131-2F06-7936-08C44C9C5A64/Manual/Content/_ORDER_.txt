@@ -3,10 +3,10 @@ Intro
 Setup
 The Day
 The Turn
+Hi Bun
+Hi Dog
 Cards
 Effects
-what-you-need
-dog-turn
 dusk
 dawn
 one-minute-teach
@@ -15,3 +15,4 @@ still-to-decide
 glossary
 Rules Guide
 Quicksheets
+notes

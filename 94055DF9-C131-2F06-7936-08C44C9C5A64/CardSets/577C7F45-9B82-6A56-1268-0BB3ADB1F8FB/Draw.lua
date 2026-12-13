@@ -2,19 +2,18 @@
 @fqxn Run Bun!.Alpha.Draw
 @desc Draws this card face. Add drawing calls inside the returned function.
 ]]
-local function drawCard(sObject, D, hDC)
+local function drawCard(sObject, D, hDC, nWidth, nHeight)
     local tRow          = _tRow;
-    local nWidth        = _nCardWidth;
-    local nHeight       = _nCardHeight;
     local sType         = tRow.Type;
 
     --Draw the tracker frame over black, then its configured trait names.
-    if (sType == "Trait") then
+    local sTracker = sType:match("^Trait (%a+)$");
+    if (sTracker == "Bun" or sTracker == "Dog") then
         Forge.DrawRectangle(0, 0, nWidth, nHeight, 0x000000FF);
-        Forge.DrawImage(_pCardSet.."/Images/Components/Frame Trait.png", 0, 0, nWidth, nHeight);
+        Forge.DrawImage(_pCardSet.."/Images/Components/Frame "..sType..".png", 0, 0, nWidth, nHeight);
 
         local tTraits = {};
-        for sTrait in pairs(CFG.Trait.Bun) do
+        for sTrait in pairs(CFG.Trait[sTracker]) do
             tTraits[#tTraits + 1] = sTrait;
         end
         table.sort(tTraits);
@@ -49,12 +48,7 @@ local function drawCard(sObject, D, hDC)
 
     --the Clockwork interval tracker is already a complete illustrated card
     if (sType == "Interval") then
-        local nScale       = math.min(nWidth / 1049, nHeight / 1500);
-        local nArtWidth    = 1049 * nScale;
-        local nArtHeight   = 1500 * nScale;
-        Forge.DrawRectangle(0, 0, nWidth, nHeight, 0x000000FF);
-        Forge.DrawImage(_pCardSet.."/Images/Clockwork/"..tRow.Name..".png",
-            (nWidth - nArtWidth) / 2, (nHeight - nArtHeight) / 2, nArtWidth, nArtHeight);
+        Forge.DrawImage(_pCardSet.."/Images/Clockwork/"..tRow.Name..".png", 0, 0, nWidth, nHeight);
         return;
     end
 
@@ -83,6 +77,7 @@ local function drawCard(sObject, D, hDC)
         Panic   = {X = nWidth * 0.06303030, Y = nHeight * 0.16888889, Width = nWidth * 0.86909091, Height = nHeight * 0.42755556},
         Startle = {X = nWidth * 0.06787879, Y = nHeight * 0.17955556, Width = nWidth * 0.86545455, Height = nHeight * 0.41600000},
         Prowl   = {X = nWidth * 0.08000000, Y = nHeight * 0.18133333, Width = nWidth * 0.84242424, Height = nHeight * 0.40711111},
+        Scrounge = {X = nWidth * 0.08000000, Y = nHeight * 0.18133333, Width = nWidth * 0.84242424, Height = nHeight * 0.40711111},
         Prep    = {X = nWidth * 0.08848485, Y = nHeight * 0.18400000, Width = nWidth * 0.82424242, Height = nHeight * 0.37866667},
         Guard   = {X = nWidth * 0.15705932, Y = nHeight * 0.19771863, Width = nWidth * 0.68504595, Height = nHeight * 0.38783270},
         Scavenge = {X = nWidth * 0.08007449, Y = nHeight * 0.18442623, Width = nWidth * 0.83798883, Height = nHeight * 0.40300546},
@@ -99,6 +94,7 @@ local function drawCard(sObject, D, hDC)
         Panic   = {X = nWidth / 2, Y = (nHeight / 2) * 0.215},
         Startle = {X = nWidth / 2, Y = (nHeight / 2) * 0.215},
         Prowl   = {X = nWidth / 2, Y = (nHeight / 2) * 0.215},
+        Scrounge = {X = nWidth / 2, Y = (nHeight / 2) * 0.215},
         Prep    = {X = nWidth / 2, Y = (nHeight / 2) * 0.215},
         Guard   = {X = nWidth / 2, Y = (nHeight / 2) * 0.240},
         Scavenge = {X = nWidth / 2, Y = (nHeight / 2) * 0.215},
@@ -115,6 +111,7 @@ local function drawCard(sObject, D, hDC)
         Panic   = {X = nWidth / 2, Y = nHeight * 0.64444444},
         Startle = {X = nWidth / 2, Y = nHeight * 0.64000000},
         Prowl   = {X = nWidth / 2, Y = nHeight * 0.64000000},
+        Scrounge = {X = nWidth / 2, Y = nHeight * 0.64000000},
         Prep    = {X = nWidth / 2, Y = nHeight * 0.59700000},
         Guard   = {X = nWidth / 2, Y = nHeight * 0.62000000},
         Scavenge = {X = nWidth / 2, Y = nHeight * 0.63400000},
@@ -137,7 +134,10 @@ local function drawCard(sObject, D, hDC)
 
     --stamp Wits into the top-center metal plate on Bun and Dog cards
     if (sType == "Bun" or sType == "Dog") then
-        Forge.DrawText("Wits"..sType, nWidth / 2, nHeight * 0.02400000, tRow.Wits or "", true, true);
+        local sWits = tRow.Wits or "";
+        local _, nWitsHeight = STYLE["WITS"..sType:upper()].Prep(D, sWits);
+        local nWitsY = math.max(nHeight * 0.02400000, nHeight * 0.02100000 + nWitsHeight / 2);
+        Forge.DrawText("Wits"..sType, nWidth / 2, nWitsY, sWits, true, true);
     end
 
     --select the inherited Bun name color by sex
@@ -231,16 +231,22 @@ local function drawCard(sObject, D, hDC)
         Forge.DrawStyledTextFit("INFORMATION", nLeft, nHeight * 0.87,
             "Reward: "..tLure.Reward, nWidth * 0.68, {"Shrink"});
         nCharacterTextTop = nHeight * 0.92;
+    elseif (sType == "Scrounge" and type(tRow.Description) == "table") then
+        for nIndex, sLine in ipairs(tRow.Description) do
+            Forge.DrawStyledTextFit("INFORMATION", nWidth * 0.10, nHeight * (0.70 + (nIndex - 1) * 0.045),
+                sLine, nWidth * 0.80, {"Shrink"});
+        end
+        nCharacterTextTop = nHeight * (0.72 + #tRow.Description * 0.045);
     elseif type(_tRow.Description) == "table" then
 
         for k, v in ipairs(_tRow.Description) do
-            local nDescriptionY = 800 + k * 30;
+            local nDescriptionY = nHeight * (800 + k * 30) / 1125;
             if (nCharacterTextTop) then
                 local _, nDescriptionHeight = STYLE["TYPE"].Prep(D, v);
                 nDescriptionY = math.max(nDescriptionY, nCharacterTextTop + nDescriptionHeight / 2);
                 nCharacterTextTop = nDescriptionY + nDescriptionHeight / 2 + nHeight * 0.00888889;
             end
-            Forge.DrawText("TYPE", 415, nDescriptionY, v, true, true);
+            Forge.DrawText("TYPE", nWidth / 2, nDescriptionY, v, true, true);
         end
     end
 
@@ -259,11 +265,47 @@ local function drawCard(sObject, D, hDC)
     end
 end
 
---Inset the composed front while keeping an opaque backing across the bleed.
+--Source size and unused edge pixels (left, top, right, bottom).
+--Guard's straight rails set the width; the two badges overhang them.
+local tFrameBounds = {
+    Almanac       = {825, 1125, 4, 4, 3, 3},
+    Guard         = {1197, 1315, 120, 0, 120, 7},
+    Interval      = {1049, 1500, 3, 3, 2, 7},
+    Nasty         = {825, 1125, 0, 1, 0, 1},
+    Panic         = {825, 1125, 8, 2, 7, 1},
+    Prep          = {825, 1125, 6, 6, 6, 7},
+    Prowl         = {825, 1125, 5, 0, 3, 0},
+    Scavenge      = {1074, 1464, 8, 1, 6, 8},
+    Startle       = {825, 1125, 0, 1, 0, 0},
+    ["Trait Bun"] = {825, 1125, 30, 41, 36, 50},
+    ["Trait Dog"] = {1074, 1464, 3, 4, 5, 4},
+};
+
+--Place the visible frame halfway between the poker trim and safe lines.
 return function(sObject, D, hDC)
     Forge.DrawRectangle(0, 0, _nCardWidth, _nCardHeight, 0x291C16FF);
-    local nScale = 0.84;
-    D.WithScale(_nCardWidth * (1 - nScale) / 2, _nCardHeight * (1 - nScale) / 2, nScale, function()
-        drawCard(sObject, D, hDC);
+    local nInsetX = _nCardWidth * 56.5 / 825;
+    local nInsetY = _nCardHeight * 56.25 / 1125;
+    local nWidth  = _nCardWidth - 2 * nInsetX;
+    local nHeight = _nCardHeight - 2 * nInsetY;
+    local nScale  = nWidth / _nCardWidth;
+    local tFrame  = tFrameBounds[_tRow.Type];
+    if (tFrame) then
+        local nSourceW, nSourceH, nLeft, nTop, nRight, nBottom = table.unpack(tFrame);
+        local nScaleX = nWidth / (nSourceW - nLeft - nRight);
+        local nScaleY = nHeight / (nSourceH - nTop - nBottom);
+        if (_tRow.Type == "Interval") then
+            local nFit = math.min(nScaleX, nScaleY);
+            nInsetX = (_nCardWidth - (nSourceW - nLeft - nRight) * nFit) / 2;
+            nInsetY = (_nCardHeight - (nSourceH - nTop - nBottom) * nFit) / 2;
+            nScaleX, nScaleY = nFit, nFit;
+        end
+        nInsetX = nInsetX - nLeft * nScaleX;
+        nInsetY = nInsetY - nTop * nScaleY;
+        nWidth  = nSourceW * nScaleX;
+        nHeight = nSourceH * nScaleY;
+    end
+    D.WithScale(nInsetX, nInsetY, nScale, function()
+        drawCard(sObject, D, hDC, nWidth / nScale, nHeight / nScale);
     end);
 end

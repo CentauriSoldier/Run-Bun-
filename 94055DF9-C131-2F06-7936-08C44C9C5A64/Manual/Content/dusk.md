@@ -12,19 +12,19 @@ Score each Brace separately, include any Natural Roll adjustments from its Chase
 | Both **Buns** in the same **Brace** were eaten that Interval | **−1 extra** | **+1 extra** |
 
 
-A full Brace eaten scores **−3** for its player and **+3** for the Dog. The Dog earns the same catch points whether a Bun is fresh or has escaped before.
+A full Brace eaten scores **−3** for its player and **+3** for the Dog. The Dog earns the same catch Coins whether a Bun is fresh or has escaped before.
 
 ## 🐾 Repeat escapes
 
 Each time a Bun escapes, add **+1 for each earlier Interval that same Bun escaped**.
 
-| Escape by the same **Bun** | Points |
+| Escape by the same **Bun** | Coins |
 | --- | ---: |
 | First | **2** |
 | Second | **3** |
 | Third | **4** |
 
-The per-Interval **+1 Brace bonus** still applies. If the same two Buns escape on all three Intervals, they score **5 + 7 + 9 = 21 points**. A Bun that escaped during Dawn and was injured during Noon gets **3 points** if it escapes during Dusk.
+The per-Interval **+1 Brace bonus** still applies. If the same two Buns escape on all three Intervals, they score **5 + 7 + 9 = 21 Coins**. A Bun that escaped during Dawn and was injured during Noon gets **3 Coins** if it escapes during Dusk.
 It has only one earlier escape.
 
 ## 🧮 Per-Interval **Brace** score matrix
@@ -40,7 +40,7 @@ Read each row in either order. The scores include the per-Interval Brace bonus o
 | Injured | Eaten | **−1**, minus the injure penalty | **+1** |
 | Eaten | Eaten | **−3** | **+3** |
 
-For example, if a Bun with one previous escape gets away and its partner is injured with a 2-point penalty, the Bun player scores **3 − 2 = 1** and the Dog scores **0**.
+For example, if a Bun with one previous escape gets away and its partner is injured with a 2-Coin penalty, the Bun player scores **3 − 2 = 1** and the Dog scores **0**.
 
 ## OLD — earlier Score at Dusk
 
@@ -58,19 +58,19 @@ For example, if a Bun with one previous escape gets away and its partner is inju
 > | Both **Buns** in the same **Brace** were eaten that day | **−1 extra** | **+1 extra** |
 >
 >
-> A full **Brace** eaten scores **−3** for its player and **+3** for the **Dog**. The **Dog** earns the same catch points whether a **Bun** is fresh or has escaped before.
+> A full **Brace** eaten scores **−3** for its player and **+3** for the **Dog**. The **Dog** earns the same catch Coins whether a **Bun** is fresh or has escaped before.
 >
 > ### 🐾 Repeat escapes
 >
 > Each time a **Bun** escapes, add **+1 for each earlier day that same Bun escaped**.
 >
-> | Escape by the same **Bun** | Points |
+> | Escape by the same **Bun** | Coins |
 > | --- | ---: |
 > | First | **2** |
 > | Second | **3** |
 > | Third | **4** |
 >
-> The daily **+1 Brace bonus** still applies. If the same two **Buns** escape on all three days, they score **5 + 7 + 9 = 21 points**. A **Bun** that escaped on Day 1 and was injured on Day 2 gets **3 points** if it escapes on Day 3.
+> The daily **+1 Brace bonus** still applies. If the same two **Buns** escape on all three days, they score **5 + 7 + 9 = 21 Coins**. A **Bun** that escaped on Day 1 and was injured on Day 2 gets **3 Coins** if it escapes on Day 3.
 > It has only one earlier escape.
 >
 > ### 🧮 Daily **Brace** score matrix
@@ -86,4 +86,4 @@ For example, if a Bun with one previous escape gets away and its partner is inju
 > | Injured | Eaten | **−1**, minus the injure penalty | **+1** |
 > | Eaten | Eaten | **−3** | **+3** |
 >
-> For example, if a **Bun** with one previous escape gets away and its partner is injured with a 2-point penalty, the **Bun** player scores **3 − 2 = 1** and the **Dog** scores **0**.
+> For example, if a **Bun** with one previous escape gets away and its partner is injured with a 2-Coin penalty, the **Bun** player scores **3 − 2 = 1** and the **Dog** scores **0**.

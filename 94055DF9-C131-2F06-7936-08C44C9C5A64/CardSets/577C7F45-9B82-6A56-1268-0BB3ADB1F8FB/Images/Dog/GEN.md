@@ -72,3 +72,17 @@ The Bun guide's cute family proportions, fingernails, and four-digit hand/foot r
 - Generate for this landscape opening. Scale uniformly and trim only small excess as needed; never stretch width and height independently. Keep essential features clear of the frame's rounded corners and decorative overlaps.
 - Check scale against the bunny world, threatening expression, eyes and teeth, restrained steampunk details, coherent anatomy and perspective, and the shared full-color and sharp-focus requirements.
 
+## 6. Returning Dogs and new designs
+
+- Use the installed portrait as a direct reference each time a named Dog returns. Check facial proportions, markings, coat, eyes, mane, ears, horns, teeth, build and scale against it. Preserve the collar, pendant, harness and other distinctive decorations. Harrow has two long, smoothly tapered ivory upper sabers. Check their roots, color, length and angle against Harrow.png.
+- Keep existing shared collars intact. Players can speculate about a common master. Leave that connection open.
+- Rotate through suitable existing Dogs before inventing more. Choose formidable, heavily muscled, athletic demon Dogs with powerful jaws and substantial legs. Avoid Pugs, Bulldogs, other flat-faced or squat designs, Dobermans and thin or scrawny builds.
+- Give new Dogs distinct silhouettes, coat colors, markings, eye colors and equipment. Compare the whole group to avoid a run of black or gray Dogs. Vary mane length, volume and shape, including some Dogs without manes. Design individual collars with different materials, fastenings and ornaments. Avoid defaulting to a gear pendant.
+- Rain Check shows an approved bone-spiked design. Bone Dry shows how short, swept-back fin-like bone ridges can follow the spine and outer legs. Reserve those features for particular Dogs.
+
+## 7. Scrounge scenes
+
+- The Dog is intent on finding something. Direct its eyes and muzzle toward the scent, object or opening. No looking into the camera. Show what the Dog is doing and what it has found.
+- Favor wilderness, woods, shorelines, isolated cabins and the outskirts of settlements. Keep away from busy Bun cities. Usually show the Dog alone without Buns. Use familiar objects to convey its enormous size.
+- Mix digging with tearing bark from a trunk, hauling a net, prying up boards, tugging a sack or reaching into a cache. Show contact and resistance where teeth or claws meet the object. Vary the direction, posture and viewpoint across the batch. Watch for repeated side views of crouching Dogs.
+- For new Dog frames, keep the imagery specific to the Dog and the action. Check neighboring frames for reused colors and motifs. Scrounge uses dark rawhide, worn metal, dirt and stones with a gnawed bone opposite a rope toy. Avoid repeating the nose, paw prints or scratch marks from earlier frames. Pocket watches, keys, spades and pouches do not suit this frame.

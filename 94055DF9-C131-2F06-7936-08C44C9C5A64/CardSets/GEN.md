@@ -28,6 +28,23 @@ Artwork is a standalone scene. Do not bake in a card border, name panel, type ba
 
 When Buns face an attacking Dog, show unmistakable terror rather than mild worry: wide fearful eyes, strained brows, open alarmed mouths, pinned or swept ears, and urgent fleeing poses. Vary expressions naturally while keeping faces adorable and readable; the threat must feel immediate. Preserve their cute steampunk hats, goggles, clothing, and accessories throughout the action.
 
+Use smooth, continuous painted shading throughout. No stippling, halftone dots, grain, speckled shadows, or artificial noise. Inspect skies, clouds, fur, water and distant scenery at full size. Keep individual hairs, material edges and background details crisp. Preserve the scene and character when correcting the finish. Low Tide and Night Shift in Alpha's Scrounge folder are examples of the approved smooth finish.
+
+For a series, compare the pictures side by side before and during production. Vary the action, pose, silhouette, facing direction, camera height, viewing angle, subject size and framing. Change the setting, time of day, lighting and weather as well. Reject repeated compositions even if the characters or colors differ. Match each character's gaze to the action unless the brief specifically calls for eye contact with the viewer.
+
+### Cast and composition review
+
+**Plan one appearance per Bun across cards.** Count recognizable background Buns too. Only plan a return when the user requests it. An occasional accidental second or third appearance is tolerable. Never schedule repeats on that basis. Leave installed art alone unless the user requests a revision.
+
+Before rendering, compare the installed Bun portraits and recent action cards across types. Keep a working cast list for the batch. For each scene, record the reference portraits, each Bun's distinctive features and outfit, the Dog design, action, camera angle, setting, time and weather. Carry the list across groups and card types. If the same face or composition appears twice in the plan, change it before submitting the prompts.
+
+- Rotate direct portrait references. An action reference can guide movement without supplying the same foreground pair or crowd every time. Once the available cast is exhausted, design new individuals within the approved family style.
+- Mix slimmer and sturdier builds from the existing portraits. Vary muzzle and cheek shape, ear length and carriage, eye shape, fur patterns and markings. Give each Bun a distinct expression and reaction appropriate to the moment. A different hat or coat color alone does not make a new Bun.
+- Vary Victorian silhouettes, occupations and mechanical equipment. Some Buns carry little gear. Others wear working devices such as a surveyor's folding sight, a courier's pneumatic dispatch pack or a watchmaker's articulated magnifier. Goggles alone should never define the whole cast.
+- Check Dogs for distinct builds, manes, markings, eyes, collars and equipment. Check the whole scene for repeated poses, pursuit direction, staging and viewpoint, even when the setting changes.
+
+Render in small groups. Before installation and before queuing the next group, compare the actual images side by side with earlier groups and installed cards. Check faces at full size and silhouettes at card size. Record who actually appeared, including unintended repeats, and adjust the next prompts and references. Never queue the entire series before this review.
+
 ## 2. Anatomy, perspective, and framing
 
 Where the depicted subject has limbs or uses tools, maintain coherent anatomy:

@@ -10,11 +10,42 @@ Hover Delay: 600
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Glossary
 
 (( Almanac ))
 
 A deck of cards that contains things like Day cards.
+
+(( Bone & Bounty ))
+[[ B&B ]]
+
+The bounty office where Dogs can change their Bun Foots for Dog Coins.
 
 (( Brace ))
 [[ Braces | Brace's | Brace’s | Braces' | Braces’ ]]
@@ -26,6 +57,15 @@ The pair of Buns belonging to one player.
 
 Interchangeable terms for a character controlled by a Bun player.
 
+(( Bun Coin ))
+
+A specific type of Coin that can be obtained at the Universal Carrot Exchange by Buns.
+
+(( Bun Foot ))
+[[ Bun Foots ]]
+
+The Dog's currency. The Dog can spend Bun Foots to pay card costs or turn them in for Coins.
+
 (( Burrow ))
 [[ Burrows | Burrow's | Burrow’s | Burrows' | Burrows’ ]]
 
@@ -34,6 +74,11 @@ A section on a Bun card. Each escaped Bun gives its player up to one play using 
 (( Burrowed ))
 
 A Bun in the Burrow area. An Injured Bun is Hidden and cannot play Burrow cards.
+
+(( Carrot ))
+[[ Carrots | Carrot(s) ]]
+
+The currency Bun players use to pay card costs or turn in for Coins.
 
 (( Catch ))
 
@@ -62,6 +107,11 @@ A Dog card that starts a pursuit. The pursuit itself is called a Chase.
 
 The value printed on a Bun card that adjusts its escape roll in a Chase.
 
+(( Coin ))
+[[ Coins ]]
+
+A unit of score. You earn Coins during gameplay. The player with the most Coins at the end of the Day wins.
+
 (( Contend ))
 
 Any adversarial Bun-versus-Bun roll.
@@ -75,7 +125,7 @@ Cozy's duration and whether an earlier turn's Prowl counts remain undecided.
 (( Dawn ))
 [[ Dawns ]]
 
-The first interval of the game, followed by Noon. Play through a series of Dog turns until every Bun has escaped or been caught and either eaten or released.
+The first interval of the game, followed by Noon. Play through a series of Rounds until every Bun has escaped or been caught (and either eaten or released).
 
 (( Day ))
 [[ Days ]]
@@ -92,16 +142,22 @@ An effect that sends a Chase toward a different Bun.
 
 The character that pursues the Buns, or the player controlling it.
 
+(( Dog Coin ))
+
+A specific type of Coin that can be obtained at the Bone and Bounty by the Dog.
+
 (( Dusk ))
 [[ Dusks ]]
 
-The third and final interval of the game, following Noon. Play through Dog turns until every Bun has escaped or been caught and either eaten or released. Completing Dusk ends the game.
+The third and final interval of the game, following Noon. Play through a series of Rounds until every Bun has escaped or been caught (and either eaten or released). Completing Dusk ends the game.
 
 (( Eat ))
+[[ Eaten | Ate ]]
 
-Remove the caught Bun from the game permanently. The Dog gains 1 point, and the Bun's player loses 1 point. Applicable Brace bonuses and Natural Roll adjustments are separate.
+Remove the caught Bun from the game permanently. The Dog gains 1 Coin, and the Bun's player loses 1 Coin. Applicable Brace bonuses and Natural Roll adjustments are separate.
 
 (( Escape ))
+[[ Escaped | Escapes | Escaping ]]
 
 The chased Bun escapes the Dog instead of being caught. Escape is the opposite outcome to Catch; only one can occur when a Chase resolves.
 
@@ -125,6 +181,11 @@ A Bun card that is face up. This term applies to any Bun card, including Prep ca
 An optional d20 check. You may choose whether to roll. Meet or exceed the stated target number to succeed; a lower roll fails. The outcome before the pipe (`|`) applies on success; the outcome after it applies on failure. If you decline, neither outcome applies.
 
 For example, `Gambit 17: draw two cards | discard one` means roll a d20: on 17 or higher, draw two cards; otherwise, discard one.
+
+(( Gold Carrot ))
+[[ Gold Carrots | Carrot Gold ]]
+
+The most valuable Carrot. A Gold Carrot is worth more than a Silver Carrot.
 
 (( Guard ))
 
@@ -168,6 +229,11 @@ If Lucky specifies a type of roll, it applies only to that type. For example, **
 
 A Dog card that baits a Bun or sets up a Chase.
 
+(( Mauled Bun Foot ))
+[[ Mauled Bun Foots | Bun Foot Mauled ]]
+
+The least valuable Bun Foot. A Mauled Bun Foot is worth less than a Nibbled Bun Foot.
+
 (( Nasty ))
 
 Nasty cards make trouble for another player's Bun.
@@ -177,23 +243,38 @@ Nasty cards make trouble for another player's Bun.
 
 The number showing on the die before modifiers.
 
+(( Nibbled Bun Foot ))
+[[ Nibbled Bun Foots | Bun Foot Nibbled ]]
+
+A Bun Foot worth more than a Mauled Bun Foot but less than a Perfect Bun Foot.
+
 (( Nice ))
 
 Nice cards help another player's Bun.
 
 (( Noon ))
 
-The second interval of the game, between Dawn and Dusk. Play through Dog turns until every Bun has escaped or been caught and either eaten or released.
+The second interval of the game, between Dawn and Dusk. Play through a series of Rounds until every Bun has escaped or been caught (and either eaten or released).
 
 (( Panic ))
 
 A Reaction card only the chased Bun's owner may play for that Bun, in response to Startle.
+
+(( Perfect Bun Foot ))
+[[ Perfect Bun Foots | Bun Foot Perfect ]]
+
+The most valuable Bun Foot. A Perfect Bun Foot is worth more than a Nibbled Bun Foot.
 
 (( Peril ))
 
 A mandatory d20 check. Roll and meet or exceed the stated target number to succeed; a lower roll fails. The outcome before the pipe (`|`) applies on success; the outcome after it applies on failure. Unlike a Gambit, a Peril cannot be declined.
 
 For example, `Peril 17: draw two cards | discard one` means roll a d20: on 17 or higher, draw two cards; otherwise, discard one.
+
+(( Plain Carrot ))
+[[ Plain Carrots | Carrot Plain ]]
+
+The least valuable Carrot. A Plain Carrot is worth less than a Silver Carrot.
 
 (( Prep ))
 
@@ -211,13 +292,21 @@ A card played in response to an event. For example, Panic responds to Startle du
 
 (( Release ))
 
-Applies only if the Dog catches a Bun. The Bun's player loses points, and the Dog gains no points. Place the released Bun in the Burrow area, Injured, and face down.
+Applies only if the Dog catches a Bun. The Bun's player loses Coins, and the Dog gains no Coins. Place the released Bun in the Burrow area, Injured, and face down.
 
-The point loss is intended to be high; the exact amount remains undecided.
+The Coin loss is intended to be high; the exact amount remains undecided.
 
 (( Roaming ))
 
 A Bun that is active in play and has not burrowed, whether face up or face down.
+
+(( Round ))
+
+A complete set of turns where each Bun and the Dog have taken a Turn.
+
+(( Run Bun! ))
+
+The game you're playing.
 
 (( Scavenge ))
 
@@ -227,6 +316,11 @@ A Survival card for finding or exchanging supplies. Its effect requires a succes
 
 Roll a d20, add the acting Roaming Bun's Scavenge value and the Scavenge card's modifier. A total of 16 or higher succeeds. A natural 20 always succeeds and a natural 1 always fails, regardless of modifiers.
 Each Roaming Bun provides one independent Scavenge opportunity per Dog turn during Preparation. Burrowed Buns do not contribute.
+
+(( Silver Carrot ))
+[[ Silver Carrots | Carrot Silver ]]
+
+A Carrot worth more than a Plain Carrot but less than a Gold Carrot.
 
 (( Startle ))
 
@@ -239,6 +333,11 @@ The Buns' shared action deck, containing Nice, Nasty, Panic, Prep, Scavenge, and
 (( Traits ))
 
 Named attributes on Bun and Dog cards that card effects can refer to. Trait names have no inherent mechanical effect; the referring card specifies what happens.
+
+(( Universal Carrot Exchange ))
+[[ UCE ]]
+
+The central trade hub that exchanges Carrots for Bun Coins.
 
 (( Unlucky ))
 

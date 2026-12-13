@@ -241,3 +241,64 @@ h3, .section-level-3 > .section-heading h3 { font-family: system-ui, sans-serif;
 @media screen {
 	.title-assembly { background-image: var(--manual-header-art), linear-gradient(#161b20, #161b20); }
 }
+
+
+/* Preserve the cover title for navigation while showing the illustrated title on the page. */
+.manual-section[data-section="document-Cover"] > .section-heading {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%) !important;
+	padding: 0 !important;
+	border: 0 !important;
+}
+.manual-section[data-section="document-Cover"] > .section-copy {
+	padding: .85rem 1rem !important;
+}
+@media (max-width: 575.98px) {
+	.manual-section[data-section="document-Cover"] > .section-copy { padding: .6rem !important; }
+}
+.section-copy p:has(> img[src*="Cover/Logo.png"]):has(> img[src*="Cover/Title.png"]) {
+	position: relative;
+	max-width: 1024px;
+	isolation: isolate;
+	margin: 0 auto !important;
+	overflow: hidden;
+	line-height: 0 !important;
+	break-inside: avoid;
+}
+.section-copy p > img[src*="Cover/Logo.png"] {
+	display: block;
+	width: 100%;
+	max-height: none;
+	height: auto;
+	margin: 0;
+	border: 0;
+}
+.section-copy p:has(> img[src*="Cover/Logo.png"]):has(> img[src*="Cover/Title.png"])::before {
+	content: "";
+	position: absolute;
+	z-index: 1;
+	left: 3%;
+	bottom: -2.5%;
+	width: 94%;
+	aspect-ratio: 3 / 1;
+	background: url("{{MANUAL_IMAGES}}Cover/Title%20Plate.png") center / contain no-repeat;
+	print-color-adjust: exact;
+	pointer-events: none;
+}
+.section-copy p:has(> img[src*="Cover/Logo.png"]) > img[src*="Cover/Title.png"] {
+	position: absolute !important;
+	display: block;
+	z-index: 2;
+	left: 14% !important;
+	bottom: 1.5% !important;
+	width: 72% !important;
+	height: auto;
+	max-height: none;
+	margin: 0;
+	border: 0;
+}
+.manual-section > .section-copy > :is(ul, ol):first-child,
+.manual-section > .section-copy > :is(ul, ol):first-child > li:first-child { margin-top: 0; }

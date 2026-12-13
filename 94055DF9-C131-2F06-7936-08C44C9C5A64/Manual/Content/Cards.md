@@ -14,12 +14,8 @@
 | **Dog** | **Havoc** | **Chase** |
 | **Dog** | **Havoc** | **Lure** |
 | **Dog** | **Havoc** | **Prowl** |
+| **Dog** | **Havoc** | **Scrounge** |
 | **Dog** | **Havoc** | **Startle** |
-
-
-PATH_GAME() + "/Images/myIng.png"
-PATH_CARDSET("Alpha") + "/Images/Bun/Aisling.png"
-
 
 ### Bun
 
