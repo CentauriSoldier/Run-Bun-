@@ -10,7 +10,7 @@ Inspect actual installed artwork before generating or editing. Use approved imag
 
 Everything belongs to Victorian-era steampunk: clothing silhouettes, furnishings, architecture, tools, brass/copper apparatus, leather, carved wood, wrought iron, gas lamps, and practical mechanical details.
 
-Steampunk must be unmistakable in every scene, including the characters, not just the background. Buns wear cute Victorian steampunk outfits with readable, varied hats, goggles, waistcoats, coats, leather straps, and appropriate brass or copper accessories. Preserve their established adorable designs and compact rabbit proportions. Do not omit their clothing and accessories when drawing crowds or action scenes. Use purposeful mechanical furnishings and architecture so the setting and its inhabitants visibly belong to the same steampunk world.
+Steampunk must be unmistakable in every scene, including the characters, not just the background. Buns wear cute Victorian steampunk outfits with readable, varied hats, goggles, waistcoats, coats, leather straps, and appropriate brass or copper accessories. Preserve their established adorable designs and compact rabbit proportions. Do not omit their clothing and accessories when drawing crowds or action scenes. Use purposeful mechanical furnishings and architecture so the setting and its inhabitants visibly belong to the same steampunk world. Reserve Victorian wigs for a rare character accent. Only a few Buns across the cast should wear them. Give most Buns natural fur and varied tufts.
 
 Demonic and evil do not mean every Dog has horns. Include hornless Dogs; when horns are present, vary their shapes and placement instead of repeating one design. Fur must not glow: no luminous coats, glowing fur markings, or light-emitting fur. Glowing eyes may use different colors. Convey evil through canine features, expression, posture, and action. Purposeful steampunk equipment on Dogs is welcome and should remain visibly integrated with their anatomy.
 
@@ -31,6 +31,12 @@ When Buns face an attacking Dog, show unmistakable terror rather than mild worry
 Use smooth, continuous painted shading throughout. No stippling, halftone dots, grain, speckled shadows, or artificial noise. Inspect skies, clouds, fur, water and distant scenery at full size. Keep individual hairs, material edges and background details crisp. Preserve the scene and character when correcting the finish. Low Tide and Night Shift in Alpha's Scrounge folder are examples of the approved smooth finish.
 
 For a series, compare the pictures side by side before and during production. Vary the action, pose, silhouette, facing direction, camera height, viewing angle, subject size and framing. Change the setting, time of day, lighting and weather as well. Reject repeated compositions even if the characters or colors differ. Match each character's gaze to the action unless the brief specifically calls for eye contact with the viewer.
+
+### Believable action
+
+Before rendering, picture the next second. At card size, can you see what each character is doing, what makes it possible and where each can move next? Compare the time needed for the action with the distance the threat can cover. Show the footing, grip, clearance, cover or head start that makes the attempt credible. Keep the outcome open.
+
+Reject a scene if it only works because the Dog waits, a character can reach impossibly far or an unseen mechanism must save them. Move the subjects or change the action. Preserve the approved characters and their proportions, especially the Buns' short legs.
 
 ### Cast and composition review
 

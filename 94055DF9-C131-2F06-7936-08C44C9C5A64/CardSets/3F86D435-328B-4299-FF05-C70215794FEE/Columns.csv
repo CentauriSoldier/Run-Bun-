@@ -1,0 +1,6 @@
+"Name","Type","Off","On","Choices","NumberType","ErrorOnEmpty","EmptyColor"
+"Name","TEXT","false","true","{}","INTEGER","false","#E6E6E6"
+"Type","TEXT","false","true","{}","INTEGER","false","#E6E6E6"
+"Deck","TEXT","false","true","{}","INTEGER","false","#E6E6E6"
+"Description","CODE","false","true","{}","INTEGER","false","#E6E6E6"
+"Flavor","TEXT","false","true","{}","INTEGER","false","#E6E6E6"
