@@ -8,7 +8,7 @@ return function(sObject, D, hDC)
     local sDeck         = _tRow.Deck;
     local pComponents   = _pCardSet.."/Images/Components";
 
-    local pArt          = pComponents.."/Resize/"..sDeck.." Flush Source/Back "..sDeck..".png";
+    local pArt          = pComponents.."/Back "..sDeck..".png";
     local nSourceWidth  = sDeck == "Survival" and 1074 or 1075;
     local nSourceHeight = sDeck == "Dog" and 1463 or 1464;
     local nScale        = math.min(nWidth / nSourceWidth, nHeight / nSourceHeight);

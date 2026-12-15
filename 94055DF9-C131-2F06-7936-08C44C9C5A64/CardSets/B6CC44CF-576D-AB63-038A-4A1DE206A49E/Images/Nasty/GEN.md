@@ -10,6 +10,15 @@ Use full color, established detailed illustration, sharp foreground and backgrou
 
 Active pursuit requires urgent escape poses and frightened victims. Use airborne strides where appropriate. Stealth and deception may use quieter poses when the story requires them. Do not add graphic injury merely to make betrayal readable.
 
+## Make the betrayal believable
+
+The Dog goes for the easiest catch. A pointing paw tells it nothing. Show the betrayer changing the odds while escaping.
+
+- **Sneaky:** Slip through a gate and quietly latch it as the other Bun races toward it.
+- **Overt:** Trip the other Bun mid-stride and keep running. Brief contact is fine if the betrayer has a clear way out.
+
+Show the victim trying to escape or regain their footing. Follow the Dog's gaze, stride, and reach. If either Bun is equally easy to catch, or either stands around waiting, restage the scene. Compare it with the approved Nasty cards before accepting it.
+
 ## Geometry and production
 
 Follow shared physical-logic checks before generation and visual review afterward: coherent perspective, connected escape routes, hinges opposite latch edges, plausible rope tension and attachments, supported structures, aligned wheels and rails, hands contacting tools, and no intersecting bodies. Prefer a simple readable mechanism over decorative complexity.

@@ -70,3 +70,10 @@ With the current values, holding one of each type is worth seven potential Coins
 - Whether early banking, saving for escape, and paying card costs each become worthwhile in actual play.
 
 The three tiers and their values are the starting point. Adjust supply, costs, risks, and rewards after testing rather than adding another tier without a purpose.
+
+## Card copy limits
+
+These limits apply across the whole game, including cards added from booster packs.
+
+- **Bun, Dog, and Almanac:** At most one copy of each Bun, each Dog, and each Almanac card.
+- **Havoc and Survival:** At most two copies of any given card in these decks.

@@ -8,7 +8,7 @@ return function(sObject, D, hDC)
     local sDeck         = "Dog";
     local pComponents   = _pCardSet.."/Images/Components";
 
-    local pArt          = pComponents.."/Resize/"..sDeck.." Flush Source/Back "..sDeck..".png";
+    local pArt          = pComponents.."/Back "..sDeck..".png";
     local nSourceWidth  = 1075;
     local nSourceHeight = 1463;
     local nScale        = math.min(nWidth / nSourceWidth, nHeight / nSourceHeight);
